@@ -1,3 +1,6 @@
+*.pemkey
+.pemkey
+
 # Dependencies
 node_modules/
 
@@ -20,3 +23,7 @@ Thumbs.db
 .idea/
 *.swp
 *.swo
+
+# Hackathon Manual Additions
+.venv
+*.json
